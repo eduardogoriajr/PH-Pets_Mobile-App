@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <defs><linearGradient id="bl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D1FAE5"/><stop offset="100%" stop-color="#10B981"/></linearGradient></defs>
+  <rect width="600" height="320" rx="24" fill="url(#bl2)"/>
+  <circle cx="485" cy="175" r="95" fill="#FFFFFF" opacity="0.28"/>
+  <path d="M425 205 L545 205 L532 238 L438 238 Z" fill="#064E3B"/>
+  <circle cx="465" cy="186" r="14" fill="#F59E0B"/><circle cx="490" cy="176" r="15" fill="#EA580C"/><circle cx="512" cy="188" r="13" fill="#D97706"/>
+  <rect x="42" y="48" width="148" height="30" rx="15" fill="#064E3B"/>
+  <text x="116" y="68" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#FFF">NUTRITION &amp; VET</text>
+  <text x="42" y="138" font-family="sans-serif" font-weight="800" font-size="30" fill="#064E3B">PH Vaccine &amp; Meal</text>
+  <text x="42" y="176" font-family="sans-serif" font-weight="800" font-size="30" fill="#064E3B">Checklist for Puppies</text>
+  <text x="42" y="220" font-family="sans-serif" font-weight="600" font-size="16" fill="#065F46">5-in-1 shots, deworming &amp; balanced bowls</text>
+</svg>

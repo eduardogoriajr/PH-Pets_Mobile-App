@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ph-peach: #FDD9B5;
+    --ph-peach-light: #FFF5EC;
+    --ph-orange: #FA8A34;
+    --ph-orange-hover: #E77520;
+    --ph-brown: #3D1E0B;
+    --ph-card: #FFFFFF;
+    --ph-text: #231F20;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2D1C3;
+  border-radius: 9999px;
+}
+
+/* Safe area insets for mobile app */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Brand heading font */
+.font-brand {
+  font-family: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+}

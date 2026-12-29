@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFE4E6"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="36" fill="url(#bg6)"/>
+  <line x1="82" y1="312" x2="254" y2="108" stroke="#9A3412" stroke-width="10" stroke-linecap="round"/>
+  <path d="M254 108 Q298 158 274 218" stroke="#FB7185" stroke-width="3.5" fill="none" stroke-dasharray="6,4"/>
+  <path d="M274 218 C298 202 326 226 306 254 C284 276 260 250 274 218 Z" fill="#F43F5E" stroke="#881337" stroke-width="3"/>
+  <path d="M274 218 C250 232 246 270 272 280 C288 264 282 240 274 218 Z" fill="#FB923C" stroke="#881337" stroke-width="3"/>
+  <circle cx="152" cy="286" r="30" fill="#38BDF8" stroke="#0369A1" stroke-width="4"/>
+  <circle cx="152" cy="286" r="10" fill="#FDE047"/>
+  <rect x="130" y="328" width="140" height="24" rx="12" fill="#E11D48"/>
+  <text x="200" y="344" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="11" fill="#FFF">FEATHER TEASER SET</text>
+</svg>

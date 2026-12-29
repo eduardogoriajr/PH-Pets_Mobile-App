@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF5EC"/><stop offset="100%" stop-color="#FDE3C8"/></linearGradient>
+    <linearGradient id="bag1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FA8A34"/><stop offset="100%" stop-color="#E06D1B"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="36" fill="url(#bg1)"/>
+  <ellipse cx="200" cy="346" rx="108" ry="18" fill="#E3C3A3" opacity="0.55"/>
+  <path d="M112 96 Q200 84 288 96 L300 322 Q200 338 100 322 Z" fill="url(#bag1)" stroke="#3D1E0B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 96 Q200 108 288 96 L284 72 Q200 64 116 72 Z" fill="#FDB87D" stroke="#3D1E0B" stroke-width="4"/>
+  <rect x="128" y="132" width="144" height="148" rx="22" fill="#FFFDF9"/>
+  <circle cx="200" cy="176" r="28" fill="#FDD9B5"/>
+  <path d="M185 170 c-3-8 6-14 15-5 9-9 18-3 15 5-3 9-15 19-15 19s-12-10-15-19z" fill="#FA8A34"/>
+  <text x="200" y="226" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#3D1E0B">BAYANIHAN</text>
+  <text x="200" y="246" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="13" fill="#FA8A34">MILK &amp; CALCIUM</text>
+  <rect x="155" y="256" width="90" height="16" rx="8" fill="#3D1E0B"/>
+  <text x="200" y="268" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#FFFFFF">PUPPY KIBBLE 1.5KG</text>
+  <circle cx="312" cy="108" r="24" fill="#22C55E"/>
+  <text x="312" y="105" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="10" fill="#FFF">VIT</text>
+  <text x="312" y="118" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="11" fill="#FFF">A+D3</text>
+</svg>
